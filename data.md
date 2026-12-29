@@ -125,17 +125,35 @@ origins:
 
 # 03 — 링크 그래프 (그룹별 허브 + 노드, 좌표 포함)
 link_groups:
-  - name: "코드"
+  - name: "코드·제작"
     hx: 200
     hy: 75
     left: true
     links:
       - target: "GitHub"
         target_url: "https://github.com/Shiene1010"
-        role_desc: "@Shiene1010"
+        role_desc: "@Shiene1010 · 구글 로그인"
         nature: "Repos"
         x: 115
-        y: 50
+        y: 35
+      - target: "OpenCode"
+        target_url: "https://opencode.ai"
+        role_desc: "무료 모델 · 맥미니 M1"
+        nature: "Agent"
+        x: 115
+        y: 70
+      - target: "VS Code + Copilot"
+        target_url: "https://code.visualstudio.com"
+        role_desc: "무료 Copilot 버전관리"
+        nature: "Editor"
+        x: 115
+        y: 105
+      - target: "Gemini"
+        target_url: "https://gemini.google.com"
+        role_desc: "무료 챗 세션 기획"
+        nature: "Chat"
+        x: 115
+        y: 140
   - name: "모임들"
     hx: 200
     hy: 215
@@ -222,23 +240,35 @@ link_groups:
         nature: "Audio"
         x: 565
         y: 285
-  - name: "커뮤니티·플레이"
+  - name: "배포·커뮤니티"
     hx: 480
     hy: 390
     right: true
     links:
+      - target: "Netlify"
+        target_url: "https://app.netlify.com/teams/shiene1010/projects"
+        role_desc: "GitHub 연결 배포"
+        nature: "Deploy"
+        x: 565
+        y: 340
+      - target: "Lovable"
+        target_url: "https://lovable.dev"
+        role_desc: "프로젝트 5개"
+        nature: "Build"
+        x: 565
+        y: 375
+      - target: "Render"
+        target_url: "https://dashboard.render.com"
+        role_desc: "백엔드 1개 활성"
+        nature: "Deploy"
+        x: 565
+        y: 410
       - target: "Discord"
         target_url: "https://discord.gg/ef6YzwNA"
         role_desc: "서버 초대"
         nature: "Chat"
         x: 565
-        y: 365
-      - target: "Steam"
-        target_url: "https://steamcommunity.com/profiles/76561198355440490/"
-        role_desc: "프로필"
-        nature: "Gaming"
-        x: 565
-        y: 415
+        y: 445
 # News (GitHub 최근 활동 3건, 매주 1회 갱신)
 news:
   - date: "2026.10"
