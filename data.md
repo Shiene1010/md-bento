@@ -143,13 +143,13 @@ link_groups:
         x: 115
         y: 70
       - target: "VS Code + Copilot"
-        target_url: "https://code.visualstudio.com"
+        target_url: "https://github.com/settings/copilot"
         role_desc: "무료 Copilot 버전관리"
         nature: "Editor"
         x: 115
         y: 105
       - target: "Gemini"
-        target_url: "https://gemini.google.com"
+        target_url: "https://gemini.google.com/app"
         role_desc: "무료 챗 세션 기획"
         nature: "Chat"
         x: 115
@@ -252,7 +252,7 @@ link_groups:
         x: 565
         y: 340
       - target: "Lovable"
-        target_url: "https://lovable.dev"
+        target_url: "https://lovable.dev/dashboard"
         role_desc: "프로젝트 5개"
         nature: "Build"
         x: 565
