@@ -291,7 +291,7 @@ publications:
   - title: "civ5 eng 20261228 02 Assyria"
     author: "YouTube · 2026.12.28"
     link_url: "https://www.youtube.com/watch?v=Y6vW1zMzLfE"
-        demo_url: "https://www.youtube.com/watch?v=Y6vW1zMzLfE"
+    demo_url: "https://www.youtube.com/watch?v=Y6vW1zMzLfE"
   - title: "문명5 앗시라아 영문판 01"
     author: "CHZZK · 2026.12.28"
     link_url: "https://chzzk.naver.com/video/16895169"
