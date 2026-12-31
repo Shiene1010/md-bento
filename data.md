@@ -97,6 +97,13 @@ work_on_build:
     link_text: "Live Demo ↗"
     link_url: "https://shiene1010.github.io/HedgeExpression/"
 
+  - title: "Tense Edge 모바일웹 데모"
+    tags: ["MOBILE-WEB", "DEMO", "CLOUDFLARE"]
+    summary: "Tense Edge 모바일웹 데모"
+    metrics_or_detail: "Cloudflare Pages 배포"
+    link_text: "Live Demo ↗"
+    link_url: "https://tense-edge-mobileweb-demo.pages.dev/"
+
 work_off_build:
   - title: "아영읽"
     tags: ["KIDS-ENGLISH", "ORGANIZER"]
@@ -250,23 +257,29 @@ link_groups:
         role_desc: "GitHub 연결 배포"
         nature: "Deploy"
         x: 565
-        y: 340
+        y: 317
       - target: "Lovable"
         target_url: "https://lovable.dev/dashboard"
         role_desc: "프로젝트 5개"
         nature: "Build"
         x: 565
-        y: 375
+        y: 349
       - target: "Render"
         target_url: "https://dashboard.render.com"
         role_desc: "백엔드 1개 활성"
         nature: "Deploy"
         x: 565
-        y: 410
+        y: 381
       - target: "Discord"
         target_url: "https://discord.gg/ef6YzwNA"
         role_desc: "서버 초대"
         nature: "Chat"
+        x: 565
+        y: 413
+      - target: "Cloudflare"
+        target_url: "https://tense-edge-mobileweb-demo.pages.dev/"
+        role_desc: "Tense Edge 모바일웹 데모 배포"
+        nature: "Deploy"
         x: 565
         y: 445
 # News (GitHub 최근 활동 3건, 매주 1회 갱신)
